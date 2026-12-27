@@ -11,10 +11,8 @@
     <style>
         body {
             margin: 0;
-            background-color: #000000;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            background: #050510;
+            color: white;
             min-height: 100vh;
         }
 
@@ -24,6 +22,57 @@
             object-fit: contain;
             opacity: 0.7;
         }
+        .gaia-section {
+    background: #0b1020;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.gaia-section h2 {
+    font-size: 32px;
+    color: #c5b3ff;
+}
+
+.gaia-section h3 {
+    margin-top: 35px;
+}
+
+.gaia-section p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.gaia-image {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 35px auto;
+    border-radius: 12px;
+}
+
+.gaia-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gaia-links a {
+    background: #30274f;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.gaia-links a:hover {
+    background: #514078;
+}
     </style>
 </head>
 
@@ -32,7 +81,54 @@
     <img src="starry-night-compressed.gif" alt="Animated Starry Night">
 
 >
+<section id="gaia-project" class="gaia-section">
 
+    <h2>🔭 Gaia DR3 Stellar Investigation</h2>
+
+    <p>
+        An independent astrophysics investigation
+        exploring how parallax measurement quality
+        influences stellar colour–magnitude distributions.
+    </p>
+
+    <img
+        src="Sample%20comparison.png"
+        alt="Gaia DR3 stellar colour-magnitude comparison"
+        class="gaia-image"
+    >
+
+    <h3>Research Overview</h3>
+
+    <p>
+        Using Python and data from the European Space
+        Agency's Gaia Data Release 3, I analysed
+        50,000 astronomical sources.
+
+        The investigation compared stellar magnitude
+        dispersion under different parallax
+        signal-to-noise thresholds.
+    </p>
+
+    <div class="gaia-links">
+
+        <a href="Rebecca_OBrien_Gaia_DR3_Research_Report.pdf"
+           target="_blank" rel="noopener noreferrer">
+            📄 Read Research Report
+        </a>
+
+        <a href="Figure%202.png"
+           target="_blank" rel="noopener noreferrer">
+            📊 Magnitude Dispersion
+        </a>
+
+        <a href="Figure%203.png"
+           target="_blank" rel="noopener noreferrer">
+            📈 Stellar Scatter
+        </a>
+
+    </div>
+
+</section>
 </body>
 </html>
 <div class="project">
